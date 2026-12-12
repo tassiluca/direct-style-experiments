@@ -36,7 +36,7 @@ mockito-core = { module = "org.mockito:mockito-core", version.ref = "mockito" }
 kotlin-testing = [ "kotest-junit5-jvm", "kotest-assertions-core-jvm", "mockito-core" ]
 
 [plugins]
-scalatest = "com.github.maiflai.scalatest:0.32"
+scalatest = "com.github.maiflai.scalatest:0.35"
 multiJvmTesting = "org.danilopianini.multi-jvm-test-plugin:0.5.8"
 dokka = "org.jetbrains.dokka:1.9.20"
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
